@@ -1,6 +1,7 @@
 # Oscilloscope-Logic-Analyzer
 
-I just purchased an oscilloscope with a signal generator, and plan to use the latter to practice reading signals with both the oscilloscope and a logic analyzer I also have.
+This represents a Claude generated plan for practicing with oscilloscope and logic analyzer. This plan was aborted in favor of [Scope-Logic](https://github.com/noaros/Scope-Logic). I leave it for information purposes.
+
 
 ## Exercises: Hantek scope + signal generator + Innomaker LA1010 + Nucleo-F429ZI
 
